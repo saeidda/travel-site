@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/83b6fcd3c4.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./src/output.css">
+    <title>Document</title>
+    <style>
+        @font-face {
+            font-family: 'Helvetica';
+            src: url(./src/font/Helvetica.ttf);
+        }
+
+        * {
+            font-family: 'Helvetica';
+        }
+    </style>
+</head>
+
+<body>
+    <header style="background-image: url(./src/img/image\ 1.png);" class="h-[1000px] w-full">
+        <nav class="w-[90%] h-20 flex justify-between items-center mx-auto">
+            <span class="text-white font-bold text-4xl">trxvl.</span>
+
+            <ul class="flex gap-6 text-white/60 font-normal">
+                <li class="hover:border-b border-white cursor-pointer">Home</li>
+                <li class="hover:border-b border-white cursor-pointer">Stays</li>
+                <li class="hover:border-b border-white cursor-pointer">Flights</li>
+                <li class="hover:border-b border-white cursor-pointer">Packages</li>
+                <li class="hover:border-b border-white cursor-pointer font-bold">Sign Up</li>
+            </ul>
+        </nav>
+
+        <h1 class="text-white text-7xl font-bold ml-35 mt-12">The whole world <br> awaits.</h1>
+
+        <!--search bar-->
+        <div
+            class="flex justify-between items-center w-[80%] h-[72px] backdrop-blur-md rounded-3xl bg-white/30 shadow-black mt-15 mx-auto p-5">
+            <div class="flex items-center ml-4 text-white/80">
+                <i class="fas fa-search text-2xl"></i>
+                <input class="ml-2 rounded-3xl outline-0 w-[300px] text-white/90" type="text"
+                    placeholder="Search destinations, hotels">
+
+            </div>
+            <div class="flex items-center justify-center gap-3 text-white/80">
+                <svg width="24px" height="24px" viewBox="0 0 24.00 24.00" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    stroke="#ffffff" stroke-width="0.00024000000000000003">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <path
+                            d="M8 12C7.44772 12 7 12.4477 7 13C7 13.5523 7.44772 14 8 14H16C16.5523 14 17 13.5523 17 13C17 12.4477 16.5523 12 16 12H8Z"
+                            fill="#ffffff"></path>
+                        <path
+                            d="M7 17C7 16.4477 7.44772 16 8 16H12C12.5523 16 13 16.4477 13 17C13 17.5523 12.5523 18 12 18H8C7.44772 18 7 17.5523 7 17Z"
+                            fill="#ffffff"></path>
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M8 3C8 2.44772 7.55228 2 7 2C6.44772 2 6 2.44772 6 3V4.10002C3.71776 4.56329 2 6.58104 2 9V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V9C22 6.58104 20.2822 4.56329 18 4.10002V3C18 2.44772 17.5523 2 17 2C16.4477 2 16 2.44772 16 3V4H8V3ZM20 10H4V17C4 18.6569 5.34315 20 7 20H17C18.6569 20 20 18.6569 20 17V10ZM4.17071 8C4.58254 6.83481 5.69378 6 7 6H17C18.3062 6 19.4175 6.83481 19.8293 8H4.17071Z"
+                            fill="#ffffff"></path>
+                    </g>
+                </svg>
+                <span>Ckeck in</span>
+            </div>
+            <div class="flex items-center gap-3 text-white/80">
+                <svg width="24px" height="24px" viewBox="0 0 24.00 24.00" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    stroke="#ffffff" stroke-width="0.00024000000000000003">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <path
+                            d="M8 12C7.44772 12 7 12.4477 7 13C7 13.5523 7.44772 14 8 14H16C16.5523 14 17 13.5523 17 13C17 12.4477 16.5523 12 16 12H8Z"
+                            fill="#ffffff"></path>
+                        <path
+                            d="M7 17C7 16.4477 7.44772 16 8 16H12C12.5523 16 13 16.4477 13 17C13 17.5523 12.5523 18 12 18H8C7.44772 18 7 17.5523 7 17Z"
+                            fill="#ffffff"></path>
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M8 3C8 2.44772 7.55228 2 7 2C6.44772 2 6 2.44772 6 3V4.10002C3.71776 4.56329 2 6.58104 2 9V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V9C22 6.58104 20.2822 4.56329 18 4.10002V3C18 2.44772 17.5523 2 17 2C16.4477 2 16 2.44772 16 3V4H8V3ZM20 10H4V17C4 18.6569 5.34315 20 7 20H17C18.6569 20 20 18.6569 20 17V10ZM4.17071 8C4.58254 6.83481 5.69378 6 7 6H17C18.3062 6 19.4175 6.83481 19.8293 8H4.17071Z"
+                            fill="#ffffff"></path>
+                    </g>
+                </svg>
+                <span>Ckeck out</span>
+            </div>
+            <div class="flex items-center gap-3 text-white/80">
+                <i class="fas fa-user"></i>
+                <span>1 room, 2 adults</span>
+            </div>
+
+            <button class="bg-white text-[#2659C3] rounded-3xl font-semibold w-[150px] p-3 text-center">Search</button>
+
+        </div>
+
+        <h3 class="text-white text-3xl font-bold ml-35 mt-12">Top categories</h3>
+        <!--categories-->
+        <div class="flex justify-between items-center mt-6 w-[80%] h-[100px] mx-auto p-3">
+            <!--icon category 1-->
+            <div
+                class="flex flex-col justify-center items-center gap-3 hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 4.png" alt="">
+                <span class="text-white/40">Beaches</span>
+            </div>
+            <!--icon category 2-->
+            <div
+                class="flex flex-col justify-center items-center gap-3 hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 16.png" alt="">
+                <span class="text-white/40">Deserts</span>
+            </div>
+            <!--icon category 3-->
+            <div
+                class="flex flex-col justify-center items-center gap-3 hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 3.png" alt="">
+                <span class="text-white/40">Mountains</span>
+            </div>
+            <!--icon category 4-->
+            <div
+                class="flex flex-col justify-center items-center gap-3 hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 13.png" alt="">
+                <span class="text-white/40">Iconic Cities</span>
+            </div>
+            <!--icon category 5-->
+            <div
+                class="flex flex-col justify-center items-center gap-3  hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 17.png" alt="">
+                <span class="text-white/40">Houseboats</span>
+            </div>
+            <!--icon category 6-->
+            <div
+                class="flex flex-col justify-center items-center gap-3 hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 10.png" alt="">
+                <span class="text-white/40">Countryside</span>
+            </div>
+            <!--icon category 7-->
+            <div
+                class="flex flex-col justify-center items-center gap-3 hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 5.png" alt="">
+                <span class="text-white/40">Camping</span>
+            </div>
+            <!--icon category 8-->
+            <div
+                class="flex flex-col justify-center items-center gap-3 hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 12.png" alt="">
+                <span class="text-white/40">Castles</span>
+            </div>
+            <!--icon category 9-->
+            <div
+                class="flex flex-col justify-center items-center gap-3 hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 15.png" alt="">
+                <span class="text-white/40">Skiing</span>
+            </div>
+            <!--icon category 10-->
+            <div
+                class="flex flex-col justify-center items-center gap-3 hover:backdrop-blur-lg hover:bg-white/10 hover:rounded-2xl hover:p-2 transition-all">
+                <img src="./src/img/image 8.png" alt="">
+                <span class="text-white/40">Tropical</span>
+            </div>
+        </div>
+        <div class="mt-30 bg-linear-to-t from-50% to-white/0 from-white h-[300px] w-full"></div>
+    </header>
+
+    <main class="h-auto w-[90%] mx-auto flex flex-col items-start -translate-y-80">
+        <h1 class="text-white text-3xl font-bold">Top Vacation Destinations</h1>
+        <!--destinaions-->
+        <div class="flex justify-between mt-6 gap-5 ml-3 h-[200px]">
+            <div class="relative ">
+                <img class="rounded-lg w-[300px]" src="./src/img/image 18.png" alt="">
+                <span class="absolute bottom-6 left-10 text-white text-2xl">Bali, Indonesia</span>
+            </div>
+            <div class="relative ">
+                <img class="rounded-lg w-[300px]" src="./src/img/image 19.png" alt="">
+                <span class="absolute bottom-6 left-10 text-white text-2xl">Kerry, Ireland</span>
+            </div>
+            <div class="relative ">
+                <img class="rounded-lg w-[300px]" src="./src/img/image 20.png" alt="">
+                <span class="absolute bottom-6 left-10 text-white text-2xl">Sydney, Australia</span>
+            </div>
+            <div class="relative ">
+                <img class="rounded-lg w-[300px]" src="./src/img/image 21.png" alt="">
+                <span class="absolute bottom-6 left-10 text-white text-2xl">Paris, France</span>
+            </div>
+        </div>
+
+        <!--offers-->
+        <h1 class="text-3xl font-bold mt-10">Offers</h1>
+        <div class="flex justify-between gap-3 h-[220px] mt-16 w-full">
+            <!--box offers 1-->
+            <div class="flex justify-center items-start gap-3 shadow-lg p-3 rounded-2xl w-[50%]">
+                <div class="w-[280px]">
+                    <img class="bg-center object-cover rounded-3xl" src="./src/img/image 22.png" alt="">
+                </div>
+                <div class="w-[50%] flex flex-col justify-start">
+                    <span class="text-[#a8a8a8] text-[14px]">Domestic Flights</span>
+                    <span class="font-bold text-xl">Huge savings on flight with <br> trxvl.</span>
+                    <span class="text-[#a8a8a8] text-[14px] mt-4">Book domestic flights starting @ just ₹1459</span>
+                    <button class="bg-[#2659C3] text-white text-[14px] mt-5 p-3 w-[130px] rounded-3xl">Book Now</button>
+                </div>
+            </div>
+            <!--box offers 2-->
+            <div class="flex justify-center items-start gap-3 shadow-lg p-3 rounded-2xl w-[50%]">
+                <div class="w-[280px]">
+                    <img class="bg-center object-cover rounded-3xl" src="./src/img/Frame 31.png" alt="">
+                </div>
+                <div class="w-[50%] flex flex-col justify-start">
+                    <span class="text-[#a8a8a8] text-[14px]">International Hotels</span>
+                    <span class="font-bold text-xl">Huge savings on flight with <br> trxvl.</span>
+                    <span class="text-[#a8a8a8] text-[14px] mt-4">Book domestic flights starting @ just ₹1459</span>
+                    <button class="bg-[#2659C3] text-white text-[14px] mt-5 p-3 w-[130px] rounded-3xl">Book Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!--Browse by property type-->
+        <h1 class="text-3xl font-bold mt-18">Browse by property type</h1>
+        <div class="flex justify-between mt-6 gap-5  h-[200px]">
+            <div class="relative ">
+                <img class="rounded-lg w-[300px]" src="./src/img/image 32.png" alt="">
+                <span class="absolute bottom-6 left-10 text-white text-2xl">Hotels</span>
+            </div>
+            <div class="relative ">
+                <img class="rounded-lg w-[300px]" src="./src/img/image 33.png" alt="">
+                <span class="absolute bottom-6 left-10 text-white text-2xl">Apartments</span>
+            </div>
+            <div class="relative ">
+                <img class="rounded-lg w-[300px]" src="./src/img/image 34.png" alt="">
+                <span class="absolute bottom-6 left-10 text-white text-2xl">Resorts</span>
+            </div>
+            <div class="relative ">
+                <img class="rounded-lg w-[300px]" src="./src/img/image 35.png" alt="">
+                <span class="absolute bottom-6 left-10 text-white text-2xl">Villas</span>
+            </div>
+        </div>
+        <!--Plan your trip with travel-->
+        <div class="relative h-[400px] w-[80%] mt-14">
+            <img class="rounded-2xl" src="./src/img/image 38.png" alt="">
+            <span class="absolute top-20 left-20 text-5xl font-bold text-white">Plan your trip with travel <br> expert
+                <p class="text-2xl font-medium mt-3">
+                    Our professional advisors can craft your perfect itinerary
+                </p>
+            </span>
+        </div>
+
+        <!--Connect with other travelers in our community-->
+        <h1 class="text-3xl font-bold mt-18">Connect with other travelers in our community</h1>
+        <div class="flex justify-between mt-6 gap-5 w-full h-[300px]">
+            <div class="relative flex flex-col shadow-xl p-3 rounded-2xl">
+                <img class="rounded-lg w-[300px]" src="./src/img/Frame 40.png" alt="">
+                <span class="text-2xl mt-5">India</span>
+                <span class="text-[#747474] text-[14px]">Travel community</span>
+                <span class="text-[#747474] text-[14px]">155,073 travelers</span>
+            </div>
+            <div class="relative flex flex-col shadow-xl p-3 rounded-2xl">
+                <img class="rounded-lg w-[300px]" src="./src/img/Frame 41.png" alt="">
+                <span class="text-2xl mt-5">Travel Talk</span>
+                <span class="text-[#747474] text-[14px]">Travel community</span>
+                <span class="text-[#747474] text-[14px]">155,073 travelers</span>
+            </div>
+            <div class="relative flex flex-col shadow-xl p-3 rounded-2xl">
+                <img class="rounded-lg w-[300px]" src="./src/img/Frame 42.png" alt="">
+                <span class="text-2xl mt-5">Beach</span>
+                <span class="text-[#747474] text-[14px]">Travel community</span>
+                <span class="text-[#747474] text-[14px]">155,073 travelers</span>
+            </div>
+            <div class="relative flex flex-col shadow-xl p-3 rounded-2xl ">
+                <img class="rounded-lg w-[260px] bg-center" src="./src/img/Frame 44.png" alt="">
+                <span class="text-2xl mt-5">Mountains</span>
+                <span class="text-[#747474] text-[14px]">Travel community</span>
+                <span class="text-[#747474] text-[14px]">155,073 travelers</span>
+            </div>
+
+        </div>
+    </main>
+
+    <!--app link-->
+    <div class="w-full h-[300px] -translate-y-54 relative">
+        <img class="bg-center bg-cover object-cover" src="./src/img/image 50.png" alt="">
+        <div class="absolute left-32 -bottom-60 flex w-[90%] mx-auto">
+            <div class="w-[30%] relative">
+                <img class="w-[250px]" src="./src/img/main.png" alt="">
+                <img class="absolute bottom-0 left-3 w-[225px]" src="./src/img/iPhone 13 Mockup label.png" alt="">
+            </div>
+            <div class="w-[50%] flex flex-col items-start relative">
+                <h1 class="text-white text-5xl font-bold">Your all-in-one travel app.</h1>
+                <p class="text-white mt-6 text-xl">Book flights, hotels, trains & rental cars anywhere in the world in
+                    just seconds. Get real-time
+                    flight updates, travel info, exclusive deals, and 30% more Trip Coins only on the app!</p>
+
+                <div class="flex items-center justify-center gap-6 text-white mt-10">
+                    <span
+                        class="hover:backdrop-blur-2xl px-6 py-3 text-xl  text-center rounded-3xl hover:bg-white/30">Email</span>
+                    <span
+                        class="hover:backdrop-blur-2xl px-6 py-3 text-xl  text-center rounded-3xl hover:bg-white/30">Moblie</span>
+                </div>
+                <span class="text-white mt-3">Enter your phone number to receive a text with a link to download the
+                    app.</span>
+                <div
+                    class="bg-white/30 backdrop-blur-2xl rounded-2xl w-[530px] h-[60px] mt-5 flex justify-between items-center">
+                    <input type="text" placeholder="+91  Moblie Number" class="ml-4 outline-0 text-white/90">
+                    <button
+                        class="bg-white text-[#2659C3] rounded-3xl font-semibold w-[220px] h-[45px] text-center mr-4">Search</button>
+
+                </div>
+
+                <div class="flex flex-col gap-10 absolute bottom-30 -right-10 w-[100px]">
+                    <hr class="text-[#bbbbbbcb] w-[50px] rotate-90">
+                    <span class="translate-x-5 text-white">or</span>
+                    <hr class="text-[#bbbbbbcb] w-[50px] rotate-90">
+                </div>
+                <div class="absolute -right-50 bottom-25 w-[200px] flex flex-col gap-6">
+                    <img src="./src/img/image 00.png" alt="">
+                    <img src="./src/img/image 23.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="h-[400px] bg-[#141414]">
+        <div class="flex justify-between items-center mt-5 w-[80%] h-[300px] mx-auto">
+            <span class="text-white font-bold text-4xl">Trxvl.</span>
+            <ul class="text-gray-400 flex flex-col items-start gap-5">
+                <li>Seslendirme ve Alt Jazz</li>
+                <li>Media Market</li>
+                <li>Seslendirme ve Alt Jazz</li>
+                <li>Seslendirme ve Alt Jazz</li>
+            </ul>
+            <ul class="text-gray-400 flex flex-col items-start gap-5">
+                <li>Self Betimes</li>
+                <li>Self Betimes</li>
+                <li>Self Betimes</li>
+                <li>Self Betimes</li>
+            </ul>
+            <ul class="text-gray-400 flex flex-col items-start gap-5">
+                <li>Yard Market</li>
+                <li>Yard Market</li>
+                <li>Yard Market</li>
+                <li>Yard Market</li>
+            </ul>
+            <ul class="text-gray-400 flex flex-col items-start gap-5">
+                <li>Hedge Karla</li>
+                <li>Hedge Karla</li>
+                <li>Hedge Karla</li>
+                <li>Hedge Karla</li>
+            </ul>
+        </div>
+        <div class="flex justify-between w-[80%] mx-auto">
+            <span class="text-gray-400">© 1997-2021 Netflix, Inc.  {i-062d573a0ee099242}</span>
+            <img src="./src/img/Social.png" alt="">
+        </div>
+    </footer>
+</body>
+
+</html>
